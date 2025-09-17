@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Үйретілген иттер туралы сайт, олар Ұлы Отан соғысы кезінде қызмет еткен. Барлық құрылғыларға бейімделген дизайн.">
+    <meta name="keywords" content="әскери иттер, Ұлы Отан соғысы, үйретілген иттер, соғыс батырлары">
+    <meta name="author" content="Әскери иттер">
+    <title>Әскери иттер - Соғыс батырлары</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Three.js для 3D моделей -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🐕 Әскери иттер</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Басты бет</a></li>
+                    <li><a href="#history">Тарих</a></li>
+                    <li><a href="#breeds">Тұқымдар</a></li>
+                    <li><a href="#heroes">Батырлар</a></li>
+                    <li><a href="#historical">Фактілер</a></li>
+                    <li><a href="#training">Оқыту</a></li>
+                    <li><a href="#models3d">3D Модельдер</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Ұлы Отан соғысының ит-батырлары</h2>
+                <p>Ұлы Отан соғысы кезінде Қызыл армияда 60 мыңнан астам ит қызмет етті. Олар сапер, байланысшы, санитар және барлаушы болды.</p>
+                <button class="cta-button">Көбірек білу</button>
+            </div>
+        </section>
+
+        <section id="history" class="history">
+            <div class="container">
+                <h2>Әскери ит өсіру тарихы</h2>
+                <div class="history-grid">
+                    <div class="history-card">
+                        <h3>1924 жыл</h3>
+                        <p>Мәскеуде Әскери ит өсіру орталық мектебінің құрылуы</p>
+                    </div>
+                    <div class="history-card">
+                        <h3>1941-1945</h3>
+                        <p>Ұлы Отан соғысы майдандарында иттерді белсенді пайдалану</p>
+                    </div>
+                    <div class="history-card">
+                        <h3>60,000+</h3>
+                        <p>Соғыс кезінде Қызыл армияда қызмет еткен иттер саны</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="breeds" class="breeds">
+            <div class="container">
+                <h2>Әскери ит тұқымдары</h2>
+                <div class="breeds-grid">
+                    <div class="breed-card">
+                        <div class="breed-image">🐕</div>
+                        <h3>Неміс овчаркасы</h3>
+                        <p>Барлық түрлі әскери қызмет үшін универсалды тұқым</p>
+                    </div>
+                    <div class="breed-card">
+                        <div class="breed-image">🐕</div>
+                        <h3>Доберман</h3>
+                        <p>Керемет күзетшілер мен барлаушылар</p>
+                    </div>
+                    <div class="breed-card">
+                        <div class="breed-image">🐕</div>
+                        <h3>Ротвейлер</h3>
+                        <p>Күшті және шыдамды соғыс иттері</p>
+                    </div>
+                    <div class="breed-card">
+                        <div class="breed-image">🐕</div>
+                        <h3>Лайка</h3>
+                        <p>Санитарлық иттер мен байланысшылар</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="heroes" class="heroes">
+            <div class="container">
+                <h2>Атақты ит-батырлар</h2>
+                <div class="heroes-grid">
+                    <div class="hero-card">
+                        <div class="hero-icon">🏆</div>
+                        <h3>Жолбарыс (Джульбарс)</h3>
+                        <p class="hero-description">Аңыздық сапер ит, 7,000-нан астам мина мен снаряд тапқан. 1945 жылғы Жеңіс парадына қатысқан. "Жауынгерлік қызметі үшін" медалімен марапатталған жалғыз жануар.</p>
+                        <div class="hero-stats">
+                            <span class="stat">🎯 7,000+ мина</span>
+                            <span class="stat">🏅 Жауынгерлік қызмет медалі</span>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-icon">🚑</div>
+                        <h3>Мұхтар</h3>
+                        <p class="hero-description">Соғыс алаңында 400-ден астам жаралы жауынгерді құтқарған санитарлық ит. Атыс астында жұмыс істеп, жаралыларды алдыңғы шептен тартып шыққан.</p>
+                        <div class="hero-stats">
+                            <span class="stat">💚 400+ құтқарылған</span>
+                            <span class="stat">⚡ Атыс астында</span>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-icon">📡</div>
+                        <h3>Рекс</h3>
+                        <p class="hero-description">Майдан сызығы арқылы 1,500-ден астам хабарлама жеткізген байланысшы ит. Артобстрел астында болса да, ешқашан хабарламаны жоғалтпаған.</p>
+                        <div class="hero-stats">
+                            <span class="stat">📨 1,500+ хабарлама</span>
+                            <span class="stat">🎯 100% жеткізу</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="historical" class="historical">
+            <div class="container">
+                <h2>Тарихи фактілер</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">1924</div>
+                        <div class="timeline-content">
+                            <h3>Әскери ит өсіру мектебі</h3>
+                            <p>Мәскеуде Әскери ит өсіру орталық мектебінің құрылуы. Бұл әскери иттерді дайындау үшін алғашқы мамандандырылған мекеме болды.</p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">🏫</span>
+                                <span>Алғашқы әскери ит мектебі</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1941</div>
+                        <div class="timeline-content">
+                            <h3>Соғыс басталуы</h3>
+                            <p>Ұлы Отан соғысы басталғанда КСРО-да 40 мың қызметтік ит болды. Соғыс аяқталғанда бұл сан 60 мыңнан астамға жетті.</p>
+                            <div class="timeline-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">40,000</span>
+                                    <span class="stat-label">соғыс басында</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">60,000+</span>
+                                    <span class="stat-label">соғыс аяғында</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1941-1945</div>
+                        <div class="timeline-content">
+                            <h3>Иттердің майдандағы қызметі</h3>
+                            <p>168 жеке әскери бөлім иттермен жұмыс істеді. Иттер мина іздеу, жаралыларды құтқару, хабарлама жеткізу және күзет қызметін атқарды.</p>
+                            <div class="timeline-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">168</span>
+                                    <span class="stat-label">әскери бөлім</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">300+</span>
+                                    <span class="stat-label">танк жойылды</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1944</div>
+                        <div class="timeline-content">
+                            <h3>Дина Волкац - кинолог</h3>
+                            <p>Харьковте туған Дина Волкац 18 жасында кинолог мамандығы бойынша соғысқа алынып, жауынгерлерге итпен жұмыс істеудің қыр-сырын үйретті.</p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">👩‍🏫</span>
+                                <span>Қызыл Жұлдыз орденімен марапатталған</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1944-1945</div>
+                        <div class="timeline-content">
+                            <h3>Жолбарыстың ерлігі</h3>
+                            <p>Сапер ит Жолбарыс Румыния, Чехословакия, Венгрия мен Австрия аумақтарын минадан тазартты. 15 мың шаршы шақырымнан астам аумақты тексеріп, минадан тазартты.</p>
+                            <div class="timeline-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">7,000+</span>
+                                    <span class="stat-label">мина табылды</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">15,000+</span>
+                                    <span class="stat-label">км² тазартылды</span>
+                                </div>
+                            </div>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">🏅</span>
+                                <span>Жауынгерлік наградасы бар жалғыз ит</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1945</div>
+                        <div class="timeline-content">
+                            <h3>Жеңіс парады</h3>
+                            <p>1945 жылдың 24 маусымында Қызыл алаңдағы Жеңіс парадына иттер батальоны қатысты. Жаралы Жолбарыс Сталиннің кителінде алынды.</p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">🎖️</span>
+                                <span>Ит-батырлар қатысқан парад</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1957</div>
+                        <div class="timeline-content">
+                            <h3>Ғарышқа алғашқы ит</h3>
+                            <p>Лайка атты ит ғарышқа алғаш рет 1957 жылы ұшырылды. Бұл адамзаттың ғарышты зерттеу тарихындағы маңызды оқиға болды.</p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">🚀</span>
+                                <span>Ғарыштық иттер дәуірінің басталуы</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">1960</div>
+                        <div class="timeline-content">
+                            <h3>Белка мен Стрелка</h3>
+                            <p>1960 жылы 19 тамызда Белка мен Стрелка атты иттер ғарышқа ұшырылды. Олар Жер айналасында орбиталық ұшуы мүмкін екендігін дәлелдеді.</p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-icon">🌟</span>
+                                <span>Адамзаттың ғарышқа ұшуына жол ашты</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="training" class="training">
+            <div class="container">
+                <h2>Әскери иттерді оқыту әдістері</h2>
+                <div class="training-grid">
+                    <div class="training-card">
+                        <div class="training-icon">💣</div>
+                        <h3>Саперлер</h3>
+                        <p>Мина мен жарылғыш заттарды іздеуге оқыту. Иттер 1 метр тереңдікке дейінгі миналарды таба алатын.</p>
+                        <div class="training-methods">
+                            <span class="method">Ойын әдісі</span>
+                            <span class="method">Марапаттау</span>
+                            <span class="method">Қайталау</span>
+                        </div>
+                    </div>
+                    
+                    <div class="training-card">
+                        <div class="training-icon">🚑</div>
+                        <h3>Санитарлар</h3>
+                        <p>Соғыс алаңында жаралыларды іздеуге оқыту. Иттер атыс астында жұмыс істеп, жаралыларды тартып шықты.</p>
+                        <div class="training-methods">
+                            <span class="method">Иіс бойынша іздеу</span>
+                            <span class="method">Тасымалдау</span>
+                            <span class="method">Сигнал беру</span>
+                        </div>
+                    </div>
+                    
+                    <div class="training-card">
+                        <div class="training-icon">📡</div>
+                        <h3>Байланысшылар</h3>
+                        <p>Майдан сызығы арқылы хабарлама жеткізу. Иттер 20 км-ге дейінгі қашықтықты жүріп өтті.</p>
+                        <div class="training-methods">
+                            <span class="method">Бағдарлау</span>
+                            <span class="method">Жасырындылық</span>
+                            <span class="method">Жылдамдық</span>
+                        </div>
+                    </div>
+                    
+                    <div class="training-card">
+                        <div class="training-icon">🛡️</div>
+                        <h3>Күзетшілер</h3>
+                        <p>Әскери нысандарды қорғау мен патрульдік жүріс. Иттер кез келген ауа-райы жағдайында жұмыс істей алатын.</p>
+                        <div class="training-methods">
+                            <span class="method">Сайқындық</span>
+                            <span class="method">Шабуыл</span>
+                            <span class="method">Қорғау</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="models3d" class="models3d">
+            <div class="container">
+                <h2>Әскери иттердің 3D модельдері</h2>
+                <p class="section-subtitle">Майданда қызмет еткен ит тұқымдарының интерактивті 3D модельдері</p>
+                
+                <div class="models3d-grid">
+                    <div class="model-card">
+                        <h3>Неміс овчаркасы</h3>
+                        <div class="model-container" id="model1">
+                            <div class="model-placeholder">
+                                <div class="loading-spinner"></div>
+                                <p>3D модель жүктелуде...</p>
+                            </div>
+                        </div>
+                        <div class="model-controls">
+                            <button class="control-btn" onclick="resetCamera('model1')">🔄 Қалпына келтіру</button>
+                            <button class="control-btn" onclick="toggleAutoRotate('model1')">🔄 Автоайналдыру</button>
+                        </div>
+                    </div>
+                    
+                    <div class="model-card">
+                        <h3>Доберман</h3>
+                        <div class="model-container" id="model2">
+                            <div class="model-placeholder">
+                                <div class="loading-spinner"></div>
+                                <p>3D модель жүктелуде...</p>
+                            </div>
+                        </div>
+                        <div class="model-controls">
+                            <button class="control-btn" onclick="resetCamera('model2')">🔄 Қалпына келтіру</button>
+                            <button class="control-btn" onclick="toggleAutoRotate('model2')">🔄 Автоайналдыру</button>
+                        </div>
+                    </div>
+                    
+                    <div class="model-card">
+                        <h3>Ротвейлер</h3>
+                        <div class="model-container" id="model3">
+                            <div class="model-placeholder">
+                                <div class="loading-spinner"></div>
+                                <p>3D модель жүктелуде...</p>
+                            </div>
+                        </div>
+                        <div class="model-controls">
+                            <button class="control-btn" onclick="resetCamera('model3')">🔄 Қалпына келтіру</button>
+                            <button class="control-btn" onclick="toggleAutoRotate('model3')">🔄 Автоайналдыру</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="model-instructions">
+                    <h3>3D модельдерді басқару:</h3>
+                    <div class="instructions-grid">
+                        <div class="instruction-item">
+                            <span class="instruction-icon">🖱️</span>
+                            <p><strong>Компьютер:</strong> СКМ - айналдыру, ПКМ - панорама, дөңгелек - масштаб</p>
+                        </div>
+                        <div class="instruction-item">
+                            <span class="instruction-icon">📱</span>
+                            <p><strong>Телефон:</strong> Бір саусақ - айналдыру, екі саусақ - масштаб</p>
+                        </div>
+                        <div class="instruction-item">
+                            <span class="instruction-icon">⌨️</span>
+                            <p><strong>Түймелер:</strong> Камераны қалпына келтіру және автоайналдыру</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2>Галерея</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">📷</div>
+                        <p>Сапер ит жұмыста</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">📷</div>
+                        <p>Жаралымен санитарлық ит</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">📷</div>
+                        <p>Хабарламамен байланысшы ит</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">📷</div>
+                        <p>1945 жылғы Жеңіс парады</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Әскери иттер. Соғыс батырларының естелігі.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
